@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #e9f0f4; color: #132f45; font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 42rem; margin: auto; padding: 1.5rem 1rem 3rem; }
+h1 { font-size: 1.8rem; }
+h2 { font-size: 1.15rem; margin-top: 2rem; }
+
+/* Louvred panel, like the white box that shelters a real weather sensor */
+.current {
+  padding: 1.5rem;
+  border: 2px solid #132f45;
+  background: repeating-linear-gradient(#fff 0 14px, #dce6ec 14px 16px);
+}
+.values { display: flex; flex-wrap: wrap; gap: 1rem 3rem; }
+.values p { margin: 0; }
+.values strong { display: block; font-size: 3.5rem; line-height: 1.1; }
+#temperature { color: #a63a1b; }
+#humidity { color: #0c6670; }
+
+button {
+  font: inherit; font-weight: 600; padding: .6rem 1.4rem;
+  background: #132f45; color: #fff; border: 0; cursor: pointer;
+}
+button:disabled { opacity: .6; cursor: wait; }
+button:focus-visible { outline: 3px solid #d98a00; outline-offset: 2px; }
+
+.scroll { max-height: 20rem; overflow: auto; background: #fff; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { padding: .5rem .75rem; text-align: left; border-bottom: 1px solid #dce6ec; }
+th { position: sticky; top: 0; background: #fff; }
